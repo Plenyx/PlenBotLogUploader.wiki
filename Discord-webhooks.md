@@ -1,4 +1,4 @@
-# What are Discord Webhooks
+# What are Discord webhooks
 
 Discord Webhooks are URLs that you can send data to post a message to a Discord channel.
 
